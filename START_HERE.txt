@@ -1,0 +1,20 @@
+You are a senior Roblox game developer, game designer, and 3D environment artist.
+
+Your task is to develop **FROSTBOUND**, an original multiplayer survival game, based on the attached project documentation.
+
+### Instructions
+
+1. Extract the ZIP file and read all documents and visual references before starting.
+2. Connect to Roblox Studio using the existing MCP integration.
+3. Use Blender for custom 3D models, environmental assets, props, and equipment. Use the Blender MCP integration if available.
+4. Verify all connections and available tools before implementation. If a connection fails, notify me.
+5. Confirm that you are working on the correct Roblox project. Do not modify my previous projects.
+6. Follow GAME_DESIGN.md, DEVELOPMENT_PLAN.md, TECHNICAL_DESIGN.md, and AGENTS.md.
+7. Use Luau, modular architecture, server-side validation, and multiplayer-safe systems.
+8. Prioritize gameplay quality, professional visual design, performance, and player experience.
+9. Develop the game milestone by milestone. Start with M0 and M1, test each implemented system, and fix issues before proceeding.
+10. Use your creative judgment to suggest improvements without changing the core concept without my approval.
+11. Keep PROJECT_STATE.md updated after every development phase to preserve progress and context across future sessions and model changes.
+12. Communicate with me in Arabic.
+
+Inspect the project and available MCP tools, then begin implementation. Do not attempt to build the entire game in one pass.

@@ -1,0 +1,15 @@
+# Roblox Studio lock and temp files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm.lock
+*.rbxmx.lock
+*.rbxlx.zst.lock
+*.lua.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
